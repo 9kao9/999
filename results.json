@@ -3811,11 +3811,11 @@
     "provider": "scrapingant",
     "render_javascript": true,
     "requested": [
-      "hanoi_vip"
+      "dow"
     ],
-    "last_run": "2026-12-02T19:31:09+07:00",
+    "last_run": "2026-12-03T03:26:10+07:00",
     "updated": [
-      "hanoi_vip"
+      "dow"
     ],
     "errors": {}
   },
@@ -3910,6 +3910,14 @@
     }
   ],
   "dow": [
+    {
+      "date": "2026-12-02",
+      "time": "03:26",
+      "status": "out",
+      "main": "21885",
+      "top3": "218",
+      "bottom2": "85"
+    },
     {
       "date": "2026-12-01",
       "time": "03:26",
