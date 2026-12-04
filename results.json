@@ -1,6 +1,14 @@
 {
   "lao": [
     {
+      "date": "2026-12-04",
+      "time": "20:36",
+      "status": "out",
+      "main": "780354",
+      "top3": "354",
+      "bottom2": "03"
+    },
+    {
       "date": "2026-12-03",
       "time": "20:31",
       "status": "out",
@@ -3869,11 +3877,11 @@
     "requested": [
       "lao"
     ],
-    "last_run": "2026-12-04T20:31:10+07:00",
-    "updated": [],
-    "errors": {
-      "lao": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
-    }
+    "last_run": "2026-12-04T20:36:06+07:00",
+    "updated": [
+      "lao"
+    ],
+    "errors": {}
   },
   "government": [
     {
