@@ -755,6 +755,14 @@
   ],
   "hanoi_special": [
     {
+      "date": "2026-12-05",
+      "time": "17:31",
+      "status": "out",
+      "main": "09656",
+      "top3": "656",
+      "bottom2": "13"
+    },
+    {
       "date": "2026-12-04",
       "time": "17:31",
       "status": "out",
@@ -3875,11 +3883,11 @@
     "provider": "scrapingant",
     "render_javascript": true,
     "requested": [
-      "dow"
+      "hanoi_special"
     ],
-    "last_run": "2026-12-05T03:26:17+07:00",
+    "last_run": "2026-12-05T17:31:08+07:00",
     "updated": [
-      "dow"
+      "hanoi_special"
     ],
     "errors": {}
   },
