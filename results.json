@@ -1,6 +1,14 @@
 {
   "lao": [
     {
+      "date": "2026-12-07",
+      "time": "20:36",
+      "status": "out",
+      "main": "775683",
+      "top3": "683",
+      "bottom2": "56"
+    },
+    {
       "date": "2026-12-04",
       "time": "20:36",
       "status": "out",
@@ -3949,11 +3957,11 @@
     "requested": [
       "lao"
     ],
-    "last_run": "2026-12-07T20:31:24+07:00",
-    "updated": [],
-    "errors": {
-      "lao": "HTTPSConnectionPool(host='laodl.com', port=443): Max retries exceeded with url: /api/website/laolot/WinPrizeHistory?type=1 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')))"
-    }
+    "last_run": "2026-12-07T20:36:09+07:00",
+    "updated": [
+      "lao"
+    ],
+    "errors": {}
   },
   "government": [
     {
