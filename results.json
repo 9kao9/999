@@ -3933,7 +3933,7 @@
     "requested": [
       "thai_stock"
     ],
-    "last_run": "2026-12-07T17:36:14+07:00",
+    "last_run": "2026-12-07T18:11:18+07:00",
     "updated": [],
     "errors": {
       "thai_stock": "thai_stock: source draw date is 2026-12-05; waiting for 2026-12-07"
