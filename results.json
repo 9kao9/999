@@ -3931,13 +3931,13 @@
     "provider": "scrapingant",
     "render_javascript": true,
     "requested": [
-      "hanoi_special"
+      "thai_stock"
     ],
-    "last_run": "2026-12-07T17:31:08+07:00",
-    "updated": [
-      "hanoi_special"
-    ],
-    "errors": {}
+    "last_run": "2026-12-07T17:36:14+07:00",
+    "updated": [],
+    "errors": {
+      "thai_stock": "thai_stock: source draw date is 2026-12-05; waiting for 2026-12-07"
+    }
   },
   "government": [
     {
