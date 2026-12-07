@@ -2879,6 +2879,14 @@
   ],
   "hanoi_vip": [
     {
+      "date": "2026-12-07",
+      "time": "19:31",
+      "status": "out",
+      "main": "43817",
+      "top3": "817",
+      "bottom2": "65"
+    },
+    {
       "date": "2026-12-06",
       "time": "19:31",
       "status": "out",
@@ -3939,11 +3947,11 @@
     "provider": "scrapingant",
     "render_javascript": true,
     "requested": [
-      "hanoi_normal"
+      "hanoi_vip"
     ],
-    "last_run": "2026-12-07T18:36:08+07:00",
+    "last_run": "2026-12-07T19:31:17+07:00",
     "updated": [
-      "hanoi_normal"
+      "hanoi_vip"
     ],
     "errors": {}
   },
