@@ -3987,11 +3987,11 @@
     "provider": "scrapingant",
     "render_javascript": true,
     "requested": [
-      "dow"
+      "nikkei_morning"
     ],
-    "last_run": "2026-12-09T03:26:20+07:00",
+    "last_run": "2026-12-09T09:36:06+07:00",
     "updated": [
-      "dow"
+      "nikkei_morning"
     ],
     "errors": {}
   },
@@ -4856,6 +4856,14 @@
     }
   ],
   "nikkei_morning": [
+    {
+      "date": "2026-12-09",
+      "time": "09:36",
+      "status": "out",
+      "main": "86667",
+      "top3": "866",
+      "bottom2": "67"
+    },
     {
       "date": "2026-12-08",
       "time": "09:36",
