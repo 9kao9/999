@@ -4083,11 +4083,11 @@
     "provider": "scrapingant",
     "render_javascript": true,
     "requested": [
-      "lao"
+      "dow"
     ],
-    "last_run": "2026-12-11T20:31:07+07:00",
+    "last_run": "2026-12-12T03:26:09+07:00",
     "updated": [
-      "lao"
+      "dow"
     ],
     "errors": {}
   },
@@ -4182,6 +4182,14 @@
     }
   ],
   "dow": [
+    {
+      "date": "2026-12-11",
+      "time": "03:26",
+      "status": "out",
+      "main": "37485",
+      "top3": "374",
+      "bottom2": "85"
+    },
     {
       "date": "2026-12-10",
       "time": "03:26",
