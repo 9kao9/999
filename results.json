@@ -4051,11 +4051,11 @@
     "provider": "scrapingant",
     "render_javascript": true,
     "requested": [
-      "nikkei_morning"
+      "nikkei_afternoon"
     ],
-    "last_run": "2026-12-11T09:36:09+07:00",
+    "last_run": "2026-12-11T13:36:09+07:00",
     "updated": [
-      "nikkei_morning"
+      "nikkei_afternoon"
     ],
     "errors": {}
   },
@@ -5682,6 +5682,14 @@
     }
   ],
   "nikkei_afternoon": [
+    {
+      "date": "2026-12-11",
+      "time": "13:36",
+      "status": "out",
+      "main": "46143",
+      "top3": "461",
+      "bottom2": "43"
+    },
     {
       "date": "2026-12-10",
       "time": "13:36",
