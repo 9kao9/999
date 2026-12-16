@@ -4203,15 +4203,12 @@
     "provider": "scrapingant",
     "render_javascript": true,
     "requested": [
-      "government",
-      "hanoi_special"
+      "hanoi_normal"
     ],
-    "last_run": "2026-12-16T17:31:07+07:00",
-    "updated": [
-      "hanoi_special"
-    ],
+    "last_run": "2026-12-16T18:31:05+07:00",
+    "updated": [],
     "errors": {
-      "government": "Sanook: ไม่พบงวดล่าสุดครบชุดใต้หัวข้อ ตรวจสลากกินแบ่งรัฐบาล"
+      "hanoi_normal": "hanoi_normal: source draw date is 2026-12-15; waiting for 2026-12-16"
     }
   },
   "government": [
