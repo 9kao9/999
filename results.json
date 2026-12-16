@@ -811,6 +811,14 @@
   ],
   "hanoi_special": [
     {
+      "date": "2026-12-16",
+      "time": "17:31",
+      "status": "out",
+      "main": "61636",
+      "top3": "636",
+      "bottom2": "60"
+    },
+    {
       "date": "2026-12-15",
       "time": "17:31",
       "status": "out",
@@ -4195,10 +4203,13 @@
     "provider": "scrapingant",
     "render_javascript": true,
     "requested": [
-      "government"
+      "government",
+      "hanoi_special"
     ],
-    "last_run": "2026-12-16T16:56:07+07:00",
-    "updated": [],
+    "last_run": "2026-12-16T17:31:07+07:00",
+    "updated": [
+      "hanoi_special"
+    ],
     "errors": {
       "government": "Sanook: ไม่พบงวดล่าสุดครบชุดใต้หัวข้อ ตรวจสลากกินแบ่งรัฐบาล"
     }
