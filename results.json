@@ -4195,13 +4195,13 @@
     "provider": "scrapingant",
     "render_javascript": true,
     "requested": [
-      "government"
+      "thai_stock"
     ],
-    "last_run": "2026-12-16T16:41:06+07:00",
-    "updated": [],
-    "errors": {
-      "government": "Sanook: ไม่พบงวดล่าสุดครบชุดใต้หัวข้อ ตรวจสลากกินแบ่งรัฐบาล"
-    }
+    "last_run": "2026-12-16T16:51:08+07:00",
+    "updated": [
+      "thai_stock"
+    ],
+    "errors": {}
   },
   "government": [
     {
@@ -6637,7 +6637,7 @@
   ],
   "thai_stock": [
     {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "time": "16:51",
       "status": "out",
       "main": "24994",
