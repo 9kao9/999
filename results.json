@@ -4227,11 +4227,11 @@
     "provider": "scrapingant",
     "render_javascript": true,
     "requested": [
-      "nikkei_morning"
+      "nikkei_afternoon"
     ],
-    "last_run": "2026-12-17T09:36:32+07:00",
+    "last_run": "2026-12-17T13:36:05+07:00",
     "updated": [
-      "nikkei_morning"
+      "nikkei_afternoon"
     ],
     "errors": {}
   },
@@ -5922,6 +5922,14 @@
     }
   ],
   "nikkei_afternoon": [
+    {
+      "date": "2026-12-17",
+      "time": "13:36",
+      "status": "out",
+      "main": "59685",
+      "top3": "596",
+      "bottom2": "85"
+    },
     {
       "date": "2026-12-16",
       "time": "13:36",
