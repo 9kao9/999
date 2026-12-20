@@ -2005,6 +2005,14 @@
   ],
   "hanoi_normal": [
     {
+      "date": "2026-12-20",
+      "time": "18:36",
+      "status": "out",
+      "main": "67795",
+      "top3": "795",
+      "bottom2": "02"
+    },
+    {
       "date": "2026-12-19",
       "time": "18:36",
       "status": "out",
@@ -4325,11 +4333,11 @@
     "requested": [
       "hanoi_normal"
     ],
-    "last_run": "2026-12-20T18:31:12+07:00",
-    "updated": [],
-    "errors": {
-      "hanoi_normal": "hanoi_normal: source draw date is 2026-12-19; waiting for 2026-12-20"
-    }
+    "last_run": "2026-12-20T18:36:12+07:00",
+    "updated": [
+      "hanoi_normal"
+    ],
+    "errors": {}
   },
   "government": [
     {
