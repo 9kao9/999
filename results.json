@@ -4339,11 +4339,11 @@
     "provider": "scrapingant",
     "render_javascript": true,
     "requested": [
-      "hanoi_vip"
+      "nikkei_morning"
     ],
-    "last_run": "2026-12-20T19:31:13+07:00",
+    "last_run": "2026-12-21T09:36:09+07:00",
     "updated": [
-      "hanoi_vip"
+      "nikkei_morning"
     ],
     "errors": {}
   },
@@ -5272,6 +5272,14 @@
     }
   ],
   "nikkei_morning": [
+    {
+      "date": "2026-12-21",
+      "time": "09:36",
+      "status": "out",
+      "main": "63702",
+      "top3": "637",
+      "bottom2": "02"
+    },
     {
       "date": "2026-12-18",
       "time": "09:36",
