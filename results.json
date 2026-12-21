@@ -4339,11 +4339,11 @@
     "provider": "scrapingant",
     "render_javascript": true,
     "requested": [
-      "nikkei_morning"
+      "nikkei_afternoon"
     ],
-    "last_run": "2026-12-21T09:36:09+07:00",
+    "last_run": "2026-12-21T13:36:26+07:00",
     "updated": [
-      "nikkei_morning"
+      "nikkei_afternoon"
     ],
     "errors": {}
   },
@@ -6066,6 +6066,14 @@
     }
   ],
   "nikkei_afternoon": [
+    {
+      "date": "2026-12-21",
+      "time": "13:36",
+      "status": "out",
+      "main": "87641",
+      "top3": "876",
+      "bottom2": "41"
+    },
     {
       "date": "2026-12-18",
       "time": "13:36",
