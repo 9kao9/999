@@ -4405,11 +4405,11 @@
     "requested": [
       "dow"
     ],
-    "last_run": "2026-12-23T03:26:28+07:00",
-    "updated": [],
-    "errors": {
-      "dow": "MSN: ไม่พบหัวข้อ DOW (DJI)"
-    }
+    "last_run": "2026-12-23T04:01:13+07:00",
+    "updated": [
+      "dow"
+    ],
+    "errors": {}
   },
   "government": [
     {
@@ -4502,6 +4502,14 @@
     }
   ],
   "dow": [
+    {
+      "date": "2026-12-22",
+      "time": "04:01",
+      "status": "out",
+      "main": "21865",
+      "top3": "218",
+      "bottom2": "65"
+    },
     {
       "date": "2026-12-21",
       "time": "03:26",
