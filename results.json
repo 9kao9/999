@@ -4435,11 +4435,11 @@
     "provider": "scrapingant",
     "render_javascript": true,
     "requested": [
-      "lao"
+      "dow"
     ],
-    "last_run": "2026-12-23T20:31:16+07:00",
+    "last_run": "2026-12-24T03:26:17+07:00",
     "updated": [
-      "lao"
+      "dow"
     ],
     "errors": {}
   },
@@ -4534,6 +4534,14 @@
     }
   ],
   "dow": [
+    {
+      "date": "2026-12-23",
+      "time": "03:26",
+      "status": "out",
+      "main": "23411",
+      "top3": "234",
+      "bottom2": "11"
+    },
     {
       "date": "2026-12-22",
       "time": "04:01",
