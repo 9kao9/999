@@ -875,6 +875,14 @@
   ],
   "hanoi_special": [
     {
+      "date": "2026-12-26",
+      "time": "17:31",
+      "status": "out",
+      "main": "92321",
+      "top3": "321",
+      "bottom2": "27"
+    },
+    {
       "date": "2026-12-25",
       "time": "17:31",
       "status": "out",
@@ -4499,13 +4507,13 @@
     "provider": "scrapingant",
     "render_javascript": true,
     "requested": [
-      "dow"
+      "hanoi_special"
     ],
-    "last_run": "2026-12-26T03:46:11+07:00",
-    "updated": [],
-    "errors": {
-      "dow": "MSN: ไม่พบหัวข้อ DOW (DJI)"
-    }
+    "last_run": "2026-12-26T17:31:16+07:00",
+    "updated": [
+      "hanoi_special"
+    ],
+    "errors": {}
   },
   "government": [
     {
