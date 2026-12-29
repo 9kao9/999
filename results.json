@@ -4581,7 +4581,7 @@
     "requested": [
       "nikkei_morning"
     ],
-    "last_run": "2026-12-29T09:36:26+07:00",
+    "last_run": "2026-12-29T09:56:24+07:00",
     "updated": [
       "nikkei_morning"
     ],
@@ -5554,7 +5554,7 @@
   "nikkei_morning": [
     {
       "date": "2026-12-29",
-      "time": "09:36",
+      "time": "09:56",
       "status": "out",
       "main": "38356",
       "top3": "383",
