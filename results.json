@@ -4611,11 +4611,11 @@
     "provider": "scrapingant",
     "render_javascript": true,
     "requested": [
-      "dow"
+      "nikkei_morning"
     ],
-    "last_run": "2026-12-30T03:26:12+07:00",
+    "last_run": "2026-12-30T09:36:09+07:00",
     "updated": [
-      "dow"
+      "nikkei_morning"
     ],
     "errors": {}
   },
@@ -5592,6 +5592,14 @@
     }
   ],
   "nikkei_morning": [
+    {
+      "date": "2026-12-30",
+      "time": "09:36",
+      "status": "out",
+      "main": "53655",
+      "top3": "536",
+      "bottom2": "55"
+    },
     {
       "date": "2026-12-29",
       "time": "09:56",
