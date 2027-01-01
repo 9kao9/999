@@ -4683,15 +4683,12 @@
     "provider": "scrapingant",
     "render_javascript": true,
     "requested": [
-      "thai_stock",
-      "hanoi_special"
+      "government"
     ],
-    "last_run": "2027-01-01T17:31:08+07:00",
-    "updated": [
-      "hanoi_special"
-    ],
+    "last_run": "2027-01-01T17:36:06+07:00",
+    "updated": [],
     "errors": {
-      "thai_stock": "thai_stock: source draw date is 2026-12-31; waiting for 2027-01-01"
+      "government": "Sanook: ไม่พบงวดล่าสุดครบชุดใต้หัวข้อ ตรวจสลากกินแบ่งรัฐบาล"
     }
   },
   "government": [
