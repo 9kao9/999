@@ -907,6 +907,14 @@
   ],
   "hanoi_special": [
     {
+      "date": "2027-01-01",
+      "time": "17:31",
+      "status": "out",
+      "main": "32592",
+      "top3": "592",
+      "bottom2": "63"
+    },
+    {
       "date": "2026-12-31",
       "time": "17:31",
       "status": "out",
@@ -4675,12 +4683,15 @@
     "provider": "scrapingant",
     "render_javascript": true,
     "requested": [
-      "government"
+      "thai_stock",
+      "hanoi_special"
     ],
-    "last_run": "2027-01-01T17:26:08+07:00",
-    "updated": [],
+    "last_run": "2027-01-01T17:31:08+07:00",
+    "updated": [
+      "hanoi_special"
+    ],
     "errors": {
-      "government": "Sanook: ไม่พบงวดล่าสุดครบชุดใต้หัวข้อ ตรวจสลากกินแบ่งรัฐบาล"
+      "thai_stock": "thai_stock: source draw date is 2026-12-31; waiting for 2027-01-01"
     }
   },
   "government": [
